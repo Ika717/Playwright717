@@ -1,0 +1,25 @@
+{
+  "name": "playwright717",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ika717/Playwright717.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Ika717/Playwright717/issues"
+  },
+  "homepage": "https://github.com/Ika717/Playwright717#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.5.2"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^9.9.0"
+  }
+}
